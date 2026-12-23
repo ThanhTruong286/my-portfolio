@@ -1,432 +1,189 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Cao Thanh Truong Portfolio</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cao Thanh Trường · Sales &amp; Office Executive</title>
+  <meta name="description" content="Cao Thanh Trường: sales and office executive with an IT background, based in Ho Chi Minh City.">
   <link rel="shortcut icon" href="./assets/images/favico.ico" type="image/x-icon">
-  <link href="https://fonts.googleapis.com/css2?family=Fira+Code&family=Inter:wght@400;700;900&display=swap"
-    rel="stylesheet" />
-  <!-- Font Awesome CDN -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
-</head>
-
-<body>
+  <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
-  <div class="container">
-    <header>
-      <div class="logo">HOPI</div>
-      <button class="burger-menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation">
-        <span class="burger-bar"></span>
-        <span class="burger-bar"></span>
-        <span class="burger-bar"></span>
-      </button>
-      <nav id="primary-navigation" class="nav-menu">
-        <ul>
-          <li><a href="#about"><span>01.</span> About Me</a></li>
-          <li><a href="#work"><span>02.</span> Where I’ve Worked</a></li>
-          <li><a href="#project"><span>03.</span> Some Things I’ve Built</a></li>
-          <li><a href="#contact"><span>04.</span> Contact</a></li>
-        </ul>
-        <a href="./assets/resume.pdf" class="resume-btn resume-btn-mobile" target="_blank" rel="noopener noreferrer">Resume</a>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a href="#top" class="brand"><span class="mono">CT</span> Cao Thanh Trường</a>
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><i class="fas fa-bars"></i></button>
+      <nav id="nav">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a href="./assets/resume.pdf" class="btn btn-small" target="_blank" rel="noopener">Download CV</a>
       </nav>
-      <a href="./assets/resume.pdf" class="resume-btn resume-btn-desktop" target="_blank" rel="noopener noreferrer">Resume</a>
-    </header>
+    </div>
+  </header>
 
-    <!-- Left Side Icon Section -->
-    <aside class="left-icon-section">
-      <a href="https://github.com/ThanhTruong286" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i
-          class="fab fa-github"></i></a>
-      <a href="https://www.instagram.com/hopihateyou" target="_blank" rel="noopener noreferrer"
-        aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-      <a href="https://www.facebook.com/hopiloveyou" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i
-          class="fab fa-facebook"></i></a>
-      <a href="https://www.linkedin.com/in/cao-t-a06304308" target="_blank" rel="noopener noreferrer"
-        aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-      <div class="vertical-line"></div>
-    </aside>
-
-    <aside class="social-icons">
-      <a href="https://github.com/ThanhTruong286" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i
-          class="fab fa-github"></i></a>
-      <a href="https://www.instagram.com/hopihateyou" target="_blank" rel="noopener noreferrer"
-        aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-      <a href="https://www.facebook.com/hopiloveyou" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i
-          class="fab fa-facebook"></i></a>
-      <a href="https://www.linkedin.com/in/cao-t-a06304308" target="_blank" rel="noopener noreferrer"
-        aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-      <div class="vertical-line"></div>
-    </aside>
-
-    <aside class="email-vertical">
-      <a href="mailto:caot43069@gmail.com">caot43069@gmail.com</a>
-      <div class="vertical-line"></div>
-    </aside>
-
-    <main>
-      <section class="intro">
-        <p class="intro-small">Hi, my name is</p>
-        <h1 class="intro-name">Cao Thanh Trường.</h1>
-        <h2 class="intro-subtitle">I develop websites and applications.</h2>
-        <p class="intro-description">
-          I’m passionate about web development and technology. With strong foundations in HTML, CSS, JavaScript, and
-          PHP,
-          I'm eager to contribute to projects that make a real impact. I strive to build accessible, efficient, and
-          user-friendly websites.
-        </p>
-      </section>
-
-
-      <section class="about-me" id="about">
-        <h2><span>01.</span> About Me</h2>
-        <div class="about-me-content">
-          <nav class="about-nav">
-            <ul>
-              <li data-job="education" class="active">Education</li>
-              <li data-job="timeframe">Timeframe</li>
-              <li data-job="skills">Skills</li>
-            </ul>
-          </nav>
-          <div class="about-details">
-            <div class="about-detail active" id="education">
-              <p style="margin: 0; font-weight: bold;">TDC - Faculty of Information Technology</p>
-              <p style="margin: 0 0 10px 0; font-size: 14px;">Sep 2022 – Jul 2025</p>
-              <p style="margin: 0; line-height: 1.6;">
-                <strong style="color: #00FF00;">Subject:</strong> Information Technology (Website Development)<br>
-                Studied comprehensive website development, covering front-end technologies (HTML, CSS, JavaScript) and
-                back-end languages (PHP, C#).<br>
-                Gained practical skills in responsive design, user experience (UX), and search engine optimization
-                (SEO).
-              </p>
-            </div>
-            <div class="about-detail" id="timeframe">
-              <p><strong style="color: #00FF00;">Short-term:</strong> Apply my programming knowledge and continue
-                learning
-                new technologies to contribute to real-world software development.</p>
-              <p><strong style="color: #00FF00;">Long-term:</strong> Become a senior web developer, capable of leading
-                technical projects and mentoring junior developers.</p>
-            </div>
-            <div class="about-detail" id="skills">
-              <p>Studied website programming with a focus on front-end (HTML, CSS, JavaScript) and back-end (PHP, C#,
-                SQL Server). Proficient in developing responsive layouts, working with WordPress, and using frameworks
-                like
-                Laravel.</p>
-              <p>Here are a few technologies I’ve been working with recently:</p>
-              <ul class="tech-list">
-                <li>HTML, CSS</li>
-                <li>JavaScript</li>
-                <li>PHP</li>
-                <li>C#</li>
-                <li>Laravel</li>
-                <li>WordPress</li>
-                <li>SQL Server</li>
-              </ul>
-            </div>
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div>
+          <p class="eyebrow">Sales &amp; Office Executive · Ho Chi Minh City</p>
+          <h1>Hi, I'm Cao Thanh Trường.</h1>
+          <p class="lead">I help customers find the right product and keep the paperwork behind every order in order.
+            Sales experience, an IT diploma and a background in digital content, looking for a role in
+            <strong>technology retail</strong> (computers, IT components, digital devices) or an <strong>office / administration</strong> team.</p>
+          <div class="actions">
+            <a href="./assets/resume.pdf" class="btn" target="_blank" rel="noopener"><i class="fas fa-file-arrow-down"></i> CV (English)</a>
+            <a href="./assets/cv-tieng-viet.pdf" class="btn btn-ghost" target="_blank" rel="noopener"><i class="fas fa-file-arrow-down"></i> CV (Tiếng Việt)</a>
+            <a href="mailto:caot43069@gmail.com" class="btn btn-ghost"><i class="fas fa-envelope"></i> Email me</a>
           </div>
         </div>
-      </section>
-
-      <section class="where-ive-worked" id="work">
-        <h2><span>02.</span> Where I’ve Worked</h2>
-        <div class="work-content">
-          <nav class="work-nav">
-            <ul>
-              <li class="active" data-job="namkienvan">Nam Kiến Văn Education</li>
-              <li data-job="ecos">Công Ty TNHH - DV ECOS</li>
-              <li data-job="scout">BHK TECH JSC</li>
-              <li data-job="starry">Lu Coffee</li>
-            </ul>
-          </nav>
-          <div class="work-details">
-            <div class="job-detail" id="namkienvan">
-              <h3>Web Developer <span>@ Nam Kien Van</span></h3>
-              <p class="work-date">June 2025 – Present</p>
-              <ul class="work-list">
-                <strong>School Website</strong>
-                <hr />
-                <br />
-                <li> Communicated with clients to understand their requirements and exchanged feedback effectively.</li>
-                <li>Designed user interfaces using Figma, ensuring user-friendly and consistent layouts.
-                </li>
-                <li>Developed the front-end using ReactJS and built the back-end with NodeJS and ExpressJS.
-                </li>
-                <li>Created internal SRS documentation to outline project features and specifications.</li>
-                <li>Managed domains and hosting through Vinahost services.
-                </li>
-                <li>Key implemented features: teacher list management, class scheduling, and course management.
-                </li>
-                <a href="https://namkienvan.edu.vn/" target="_blank" rel="noopener noreferrer">My result</a>
-              </ul>
-            </div>
-            <div class="job-detail" id="ecos" style="display:none;">
-              <h3>ReactJS Intern <span>@ ECOS</span></h3>
-              <p class="work-date">Nov 2024 – Jan 2025</p>
-              <ul class="work-list">
-                <strong>ReactJS Project Internship (Social Media Website)</strong>
-                <hr />
-                <br />
-                <li>Conducted business analysis to understand project goals and user needs.
-                </li>
-                <li>Designed the UI using Figma, focusing on clarity and visual appeal.
-                </li>
-                <li>Drafted and documented the Software Requirements Specification (SRS) based on research insights.
-                </li>
-                <li>Developed the front-end using ReactJS, enhancing responsiveness and user experience.
-
-                </li>
-                <li>Built the back-end using NodeJS and ExpressJS, implementing RESTful APIs for seamless integration.
-
-                </li>
-                <li>Performed unit testing using Jest to ensure reliability and stability across features.
-
-                </li>
-                <li>Integrated front-end and back-end components for smooth functionality and performance.
-                </li>
-              </ul>
-            </div>
-            <div class="job-detail" id="scout" style="display:none;">
-              <h3>Power App Intern <span>@ BHK</span></h3>
-              <p class="work-date">Jun 2024 – Sep 2024</p>
-              <ul class="work-list">
-                <strong>Shift Management Application</strong>
-                <hr />
-                <br />
-                <li> Designed the UI using Figma, focusing on intuitive and user-friendly layouts.
-                </li>
-                <li>Drafted the SRS based on project requirements.
-                </li>
-                <li>Created an Entity-Relationship Diagram (ERD) to visualize and structure project data.</li>
-                <li>Developed features in Power Apps using UI prototypes from Figma.
-                </li>
-                <li>Built core functionalities like employee shift tracking, rescheduling, and admin controls.
-                </li>
-                <strong>Payment Advance Application</strong>
-                <hr />
-                <br />
-                <li> Researched and analyzed real business needs related to salary advances by consulting with the
-                  accounting department.
-                </li>
-                <li>Drafted and documented the SRS based on insights from the research.
-                </li>
-                <li>Designed the database schema and built an ERD to define data relationships.
-                </li>
-                <li>Created the UI using Figma and implemented the system using Power Apps
-                </li>
-                <li>Developed modules for request submission, approval, processing, and reporting of advance payments.
-                </li>
-                <li>Designed a flexible approval system based on organizational hierarchy.
-                </li>
-              </ul>
-            </div>
-            <div class="job-detail" id="starry" style="display:none;">
-              <h3>Bartending <span>@ Lu Coffee</span></h3>
-              <p class="work-date">Dec 2023 – Jan 2024</p>
-              <ul class="work-list">
-                <li>Prepared beverages according to the menu and customer requests</li>
-                <li>Maintained cleanliness and organization of the bar area</li>
-                <li>Provided drink recommendations and professional customer service</li>
-                <li>Assisted in developing new drink recipes and improving service workflow</li>
-              </ul>
-
-            </div>
-            <div class="job-detail" id="mullenlowe" style="display:none;">
-              <h3>Intern <span>@ MullenLowe</span></h3>
-              <p class="work-date">Jun 2012 – Dec 2012</p>
-              <ul class="work-list">
-                <li>Supported the development team with various tasks</li>
-                <li>Learned best practices in software development</li>
-                <li>Assisted in project management and coordination</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="some-things-ive-built" id="project">
-        <h2><span>03.</span> Some Things I’ve Built</h2>
-        <div class="projects">
-          <div class="project featured-project">
-            <img src="./assets/images/namkienvan.png" alt="Lugx" />
-            <div class="project-info">
-              <p class="featured-label">Featured Project</p>
-              <h3>Nam Kien Van Education Website</h3>
-              <p class="project-description">
-                A website for a system of after-school cultural teaching centers. A place for you to interact with
-                enthusiastic teachers
-              </p>
-              <div class="project-tech">
-                <span><a href="https://templatemo.com/tm-589-lugx-gaming" target="_blank"
-                    rel="noopener noreferrer">ReactJS</a></span>
-                <span>Bootstrap 5</span>
-                <span>NodeJS</span>
-                <span>ExpressJS</span>
-                <span>MySQL</span>
-              </div>
-              <div class="project-links">
-                <!-- <a href="https://github.com/ThanhTruong286/game-selling-website?tab=readme-ov-file" target="_blank"
-                  aria-label="GitHub"><i class="fab fa-github"></i></a> -->
-                <a href="https://namkienvan.edu.vn" target="_blank" aria-label="External Link"><i
-                    class="fas fa-external-link-alt"></i></a>
-              </div>
-            </div>
-          </div>
-          <div class="project featured-project">
-            <img src="./assets/images/lugx.png" alt="Lugx" />
-            <div class="project-info">
-              <p class="featured-label">Featured Project</p>
-              <h3>Lugx - Game Selling Website</h3>
-              <p class="project-description">
-                A game selling website like Steam built with Laravel and Lugx template. This is the best place where we
-                can buy or sell games.
-              </p>
-              <div class="project-tech">
-                <span>VS Code</span>
-                <span><a href="https://templatemo.com/tm-589-lugx-gaming" target="_blank" rel="noopener noreferrer">Lugx
-                    Template</a></span>
-                <span>Bootstrap 5</span>
-                <span>Laravel</span>
-                <span>WAMP Server</span>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/ThanhTruong286/game-selling-website?tab=readme-ov-file" target="_blank"
-                  aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <!-- <a href="#" aria-label="External Link"><i class="fas fa-external-link-alt"></i></a> -->
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Other Noteworthy Projects Section -->
-      <section class="other-noteworthy-projects">
-        <h2>Other Noteworthy Projects</h2>
-        <a href="https://github.com/ThanhTruong286" class="archive-link">view the archive</a>
-        <div class="projects-grid">
-          <div class="project-card">
-            <div class="folder-icon">&#128193;</div>
-            <h3>Knife Hit Clone</h3>
-            <p>This is a Front-end course project at school, and my team decided to create a game using JavaScript on
-              the Cocos platform</p>
-            <div class="project-tags">
-              <span>JavaScript</span>
-              <span>Cocos</span>
-              <span>VS Code</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/ThanhTruong286/CloneKnifeHit" target="_blank" aria-label="GitHub"><i
-                  class="fab fa-github"></i></a>
-              <!-- <a href="#" aria-label="External Link"><i class="fas fa-external-link-alt"></i></a> -->
-            </div>
-          </div>
-          <div class="project-card">
-            <div class="folder-icon">&#128193;</div>
-            <h3>Social Network Interface</h3>
-            <p>Social Network Interface is a front-end project that simulates the user interface of a modern social
-              networking platform.</p>
-            <div class="project-tags">
-              <span>ReactJS</span>
-              <span>NodeJS</span>
-              <span>ExpressJS</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/ThanhTruong286/social-network" target="_blank" aria-label="GitHub"><i
-                  class="fab fa-github"></i></a>
-              <!-- <a href="#" aria-label="External Link"><i class="fas fa-external-link-alt"></i></a> -->
-            </div>
-          </div>
-          <div class="project-card">
-            <div class="folder-icon">&#128193;</div>
-            <h3>iOS Money Management App</h3>
-            <p>Find out how we built a custom headless CMS with Node, Express, and Firebase for a project at Upstatement
-            </p>
-            <div class="project-tags">
-              <span>Xcode</span>
-              <span>Swift</span>
-              <span>Firebase</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/ThanhTruong286/MoneyManagement" target="_blank" aria-label="GitHub"><i
-                  class="fab fa-github"></i></a>
-              <!-- <a href="#" aria-label="External Link"><i class="fas fa-external-link-alt"></i></a> -->
-            </div>
-          </div>
-          <div class="project-card">
-            <div class="folder-icon">&#128193;</div>
-            <h3>Android Food Management App</h3>
-            <p>Android Food Management App is a mobile application designed to help users efficiently track, organize,
-              and manage their food inventory.</p>
-            <div class="project-tags">
-              <span>Java</span>
-              <span>Android Studio</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/ThanhTruong286/food-management-android" target="_blank" aria-label="GitHub"><i
-                  class="fab fa-github"></i></a>
-              <!-- <a href="#" aria-label="External Link"><i class="fas fa-external-link-alt"></i></a> -->
-            </div>
-          </div>
-          <div class="project-card">
-            <div class="folder-icon">&#128193;</div>
-            <h3>Shop Management</h3>
-            <p>Shop Manager is a desktop application developed using Windows Forms (WinForms) that provides a simple yet
-              effective solution for managing small retail shops or store inventories.</p>
-            <div class="project-tags">
-              <span>C#</span>
-              <span>MySQL</span>
-              <span>VS Code</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/ThanhTruong286/shop-manager-winform-project" target="_blank"
-                aria-label="GitHub"><i class="fab fa-github"></i></a>
-              <!-- <a href="#" aria-label="External Link"><i class="fas fa-external-link-alt"></i></a> -->
-            </div>
-          </div>
-          <div class="project-card">
-            <div class="folder-icon">&#128193;</div>
-            <h3>Ocean - Music Website</h3>
-            <p>A music streaming website that allows users to explore and enjoy a wide variety of music. Ocean Music
-              provides a seamless experience for music listeners, artists, and administrator</p>
-            <div class="project-tags">
-              <span>ReactJS</span>
-              <span>NodeJS</span>
-              <span>ExpressJS</span>
-              <span>Wamp Server</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/ThanhTruong286/ocean-music-website" target="_blank" aria-label="GitHub"><i
-                  class="fab fa-github"></i></a>
-              <!-- <a href="#" aria-label="External Link"><i class="fas fa-external-link-alt"></i></a> -->
-            </div>
-          </div>
-        </div>
-        <!-- <button class="show-more-btn">Show More</button> -->
-      </section>
-
-    </main>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact-section">
-      <h2><span>04.</span> Contact</h2>
-      <p>Feel free to reach out to me via email or social media. I’m always open to discussing new projects, creative
-        ideas, or opportunities to be part of your visions.</p>
-      <a href="mailto:brittany.chiang@gmail.com" class="contact-email">caot43069@gmail.com</a>
+        <ul class="facts">
+          <li><span>Sales</span><b>ATS-1</b><small>Mechanical equipment · 2025–2026</small></li>
+          <li><span>Content</span><b>40+ channels</b><small>YouTube media team · 2026</small></li>
+          <li><span>Education</span><b>IT diploma</b><small>Thu Duc College of Technology</small></li>
+        </ul>
+      </div>
     </section>
 
-    <!-- Footer Section -->
-    <footer class="footer">
-      <p>Designed & Built by Cao Thanh Truong</p>
-      <p>© 2025 Cao Thanh Trường. All rights reserved.</p>
-      <div class="footer-social-icons">
-        <a href="https://github.com/ThanhTruong286" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-        <a href="https://www.instagram.com/hopihateyou" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-        <a href="https://www.facebook.com/hopiloveyou" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
-        <a href="https://www.linkedin.com/in/cao-t-a06304308" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+    <section id="about" class="section">
+      <div class="wrap two-col">
+        <h2>About</h2>
+        <div>
+          <p>I started in IT: I studied website development at Thu Duc College of Technology and built web projects
+            for real clients. Working with those clients showed me I enjoy the customer side most, so I moved into
+            sales: advising customers, quoting, closing orders and looking after them afterwards.</p>
+          <p>Since then I have also produced content for a network of YouTube channels, which taught me to keep many
+            deadlines, files and checklists under control at once. I can talk about technical products in plain
+            language and I am quick with Excel and office software.</p>
+        </div>
       </div>
-    </footer>
-  </div>
-</body>
+    </section>
 
+    <section id="experience" class="section alt">
+      <div class="wrap">
+        <h2>Experience</h2>
+        <ol class="timeline">
+          <li>
+            <div class="when">04/2026 – 12/2026</div>
+            <div class="card">
+              <h3>Content Production Executive <span>· YouTube media team</span></h3>
+              <ul>
+                <li>Produced long-form documentary and story videos for 40+ YouTube channels in English, German, Portuguese and Spanish.</li>
+                <li>Wrote and edited scripts; used AI tools for voice-over, images and video; checked facts and quality before delivery.</li>
+                <li>Wrote SEO titles, descriptions and tags, prepared thumbnails and managed videos in YouTube Studio.</li>
+                <li>Followed views and audience retention to choose topics and improve the next videos.</li>
+                <li>Kept files, deadlines and deliveries organized across many channels; wrote workflow guides for the team.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <div class="when">11/2025 – 03/2026</div>
+            <div class="card">
+              <h3>Sales Executive <span>· ATS-1 (mechanical equipment)</span></h3>
+              <ul>
+                <li>Advised customers on mechanical products, matched products to their needs, sent quotations and closed orders.</li>
+                <li>Found new customers by phone and messaging and followed up leads.</li>
+                <li>Looked after existing customers after the sale and handled returns and complaints.</li>
+                <li>Prepared quotations and contracts, tracked orders through delivery and kept sales records in Excel.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <div class="when">06/2025 – 10/2025</div>
+            <div class="card">
+              <h3>Web Developer <span>· Nam Kiến Văn Education</span></h3>
+              <ul>
+                <li>Worked directly with the client: gathered requirements, presented designs and turned feedback into changes.</li>
+                <li>Wrote the requirements document and built the school website with teacher, class-schedule and course management.</li>
+                <li>Handled the domain and hosting with the provider (Vinahost).</li>
+              </ul>
+              <a class="more" href="https://namkienvan.edu.vn" target="_blank" rel="noopener">namkienvan.edu.vn <i class="fas fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </li>
+          <li>
+            <div class="when">06/2024 – 01/2025</div>
+            <div class="card">
+              <h3>IT Intern <span>· BHK TECH JSC, then ECOS Services Co., Ltd.</span></h3>
+              <ul>
+                <li>BHK TECH: met the accounting department to understand salary advances, then documented and built a request-and-approval app and a shift-management app (Power Apps).</li>
+                <li>ECOS: analysed user needs, wrote the requirements and built a social media web app with a small team.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="wrap">
+        <h2>Skills</h2>
+        <div class="grid skills">
+          <div class="card"><i class="fas fa-handshake"></i><h3>Sales &amp; customers</h3>
+            <p>Needs-based product advice, quotations, closing, finding new customers, after-sales care, returns and complaints.</p></div>
+          <div class="card"><i class="fas fa-table"></i><h3>Office</h3>
+            <p>Excel, Word, PowerPoint, Google Workspace. Contracts, order tracking, data entry, reports and process documents.</p></div>
+          <div class="card"><i class="fas fa-microchip"></i><h3>Technology</h3>
+            <p>IT diploma. Comfortable with computers and software and explaining technical features simply. Web basics: HTML/CSS, WordPress, ReactJS.</p></div>
+          <div class="card"><i class="fas fa-photo-film"></i><h3>Digital content</h3>
+            <p>YouTube Studio, SEO titles and descriptions, thumbnails, AI tools for voice, images and video, Figma.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section alt">
+      <div class="wrap">
+        <h2>Web projects</h2>
+        <p class="note">From my IT studies and developer work.</p>
+        <div class="grid projects">
+          <a class="project" href="https://namkienvan.edu.vn" target="_blank" rel="noopener">
+            <img src="./assets/images/namkienvan.png" alt="Nam Kien Van Education website" loading="lazy">
+            <div><h3>Nam Kiến Văn Education</h3><p>School website for a chain of education centers.</p><small>ReactJS · Node.js · MySQL</small></div>
+          </a>
+          <a class="project" href="https://github.com/ThanhTruong286/game-selling-website" target="_blank" rel="noopener">
+            <img src="./assets/images/lugx.png" alt="Lugx game store website" loading="lazy">
+            <div><h3>Lugx game store</h3><p>Website to buy and sell games, built on the Lugx template.</p><small>Laravel · Bootstrap 5</small></div>
+          </a>
+          <a class="project" href="https://github.com/ThanhTruong286/ocean-music-website" target="_blank" rel="noopener">
+            <img src="./assets/images/music.png" alt="Ocean music website" loading="lazy">
+            <div><h3>Ocean music</h3><p>Music streaming site with listener, artist and admin roles.</p><small>ReactJS · Node.js · Express.js</small></div>
+          </a>
+          <a class="project" href="https://github.com/ThanhTruong286/social-network" target="_blank" rel="noopener">
+            <img src="./assets/images/social.png" alt="Social network interface" loading="lazy">
+            <div><h3>Social network</h3><p>Interface of a modern social networking platform.</p><small>ReactJS · Node.js · Express.js</small></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section">
+      <div class="wrap two-col">
+        <h2>Education</h2>
+        <div class="card">
+          <h3>Thu Duc College of Technology (TDC) <span>· 09/2022 – 07/2025</span></h3>
+          <p>Faculty of Information Technology · Information Technology (Website Development).</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="wrap">
+        <h2>Let's talk</h2>
+        <p>Open to sales roles in technology retail and to office / administration positions in Ho Chi Minh City.</p>
+        <div class="actions center">
+          <a href="mailto:caot43069@gmail.com" class="btn"><i class="fas fa-envelope"></i> caot43069@gmail.com</a>
+          <a href="https://www.linkedin.com/in/cao-t-a06304308" class="btn btn-ghost" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a>
+          <a href="https://github.com/ThanhTruong286" class="btn btn-ghost" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap">© 2026 Cao Thanh Trường</div></footer>
+</body>
 </html>

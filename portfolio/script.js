@@ -1,85 +1,29 @@
 document.addEventListener('DOMContentLoaded', () => {
-  // ===== ABOUT SECTION =====
-  const aboutTabs = document.querySelectorAll('.about-nav li');
-  const aboutDetails = document.querySelectorAll('.about-details .about-detail');
-
-  aboutTabs.forEach(tab => {
-    tab.addEventListener('click', () => {
-      aboutTabs.forEach(t => t.classList.remove('active'));
-      tab.classList.add('active');
-
-      const id = tab.getAttribute('data-job');
-      aboutDetails.forEach(detail => detail.classList.remove('active'));
-
-      const target = document.getElementById(id);
-      if (target) target.classList.add('active');
+  // Mobile menu
+  const btn = document.querySelector('.menu-btn');
+  const nav = document.getElementById('nav');
+  if (btn && nav) {
+    btn.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(open));
     });
-  });
+    nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      nav.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+    }));
+  }
 
-  // ===== WORK SECTION =====
-  const workTabs = document.querySelectorAll('.work-nav li');
-  const workDetails = document.querySelectorAll('.work-details .job-detail');
+  // Shadow under the top bar once the page scrolls
+  const bar = document.querySelector('.topbar');
+  const onScroll = () => bar && bar.classList.toggle('scrolled', window.scrollY > 8);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
 
-  workTabs.forEach(tab => {
-    tab.addEventListener('click', () => {
-      workTabs.forEach(t => t.classList.remove('active'));
-      tab.classList.add('active');
-
-      const id = tab.getAttribute('data-job');
-      workDetails.forEach(detail => detail.style.display = 'none');
-
-      const target = document.getElementById(id);
-      if (target) target.style.display = 'block';
-    });
-  });
-
-  // ===== SCROLL ANIMATIONS =====
-  const animatedElements = document.querySelectorAll('.intro, .about-me, .where-ive-worked, .some-things-ive-built, .contact-section, .footer');
-
-  const observerOptions = {
-    root: null,
-    rootMargin: '0px',
-    threshold: 0.1
-  };
-
-  const observer = new IntersectionObserver((entries, observer) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.style.animationPlayState = 'running';
-        observer.unobserve(entry.target);
-      }
-    });
-  }, observerOptions);
-
-  animatedElements.forEach(el => {
-    el.style.animationPlayState = 'paused';
-    observer.observe(el);
-  });
-
-  // ===== BURGER MENU TOGGLE =====
-  const burgerMenu = document.querySelector('.burger-menu');
-  const navMenu = document.querySelector('nav.nav-menu');
-
-  if (burgerMenu && navMenu) {
-    burgerMenu.addEventListener('click', () => {
-      const expanded = burgerMenu.getAttribute('aria-expanded') === 'true' || false;
-      burgerMenu.setAttribute('aria-expanded', !expanded);
-      navMenu.classList.toggle('open');
-    });
+  // Gentle fade-in for sections
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(entries => entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }), { threshold: 0.08 });
+    document.querySelectorAll('.section').forEach(s => { s.classList.add('fade'); io.observe(s); });
   }
 });
-
-// Ngăn trình duyệt khôi phục vị trí cuộn khi reload
-if ('scrollRestoration' in history) {
-  history.scrollRestoration = 'manual';
-}
-
-// Khi reload xong thì cuộn về đầu
-window.addEventListener('load', function () {
-  window.scrollTo(0, 0);
-});
-
-function toggleMenu() {
-  const nav = document.querySelector('.nav-menu');
-  nav.classList.toggle('active');
-}
